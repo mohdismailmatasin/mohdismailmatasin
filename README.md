@@ -1,15 +1,5 @@
 # Hi there 👋
-🧠 Learning by building | Rust • Python • Shell | Linux power user | 🇲🇾
----
-## 📂 Featured Projects
-### [archcln](https://github.com/mohdismailmatasin/archcln)
-> Arch Linux cleanup tool built with Rust
-### [lin-iasl](https://github.com/mohdismailmatasin/lin-iasl)
-> A modern GTK3-based graphical editor for ACPI source code and tables
-### [suprima-asra](https://github.com/mohdismailmatasin/suprima-asra)
-> An enhanced Zsh theme for the terminal enthusiasts
-### [zsh-plugins](https://github.com/mohdismailmatasin/zsh-plugins)
-> A modern, fast, and optimized collection of essential ZSH plugins
+🧠 Learning by building | Rust • Python • Shell | Linux Power User | 🇲🇾
 ---
 ## 🛠️ Tech Stack
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
