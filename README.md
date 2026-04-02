@@ -7,6 +7,3 @@
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ---
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohdismailmatasin&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
